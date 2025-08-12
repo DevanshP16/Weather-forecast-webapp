@@ -1,0 +1,146 @@
+  /* Reset + base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to top right, #89f7fe, #66a6ff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: cente;
+  justify-content: center;
+  padding: 20px;
+  background-image: url(https://wallpapers.com/images/high/rainy-weather-landscape-80gn04fddeo52ka2.webp);
+  
+  
+}
+
+/* Container */
+.app-container {
+  background: rgba(232, 232, 231, 0.6);
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  height: 700px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.9);
+  transition: all 0.3s ease;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #0057b7;
+}
+
+header p {
+  font-size: 1rem;
+  color: #0a0a0a;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #74d3f9;
+  border-radius: 10px;
+  font-size: .9rem;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background-color: #0057b7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #003e8a;
+}
+
+/* Weather display */
+.weather-card {
+  background-color: #bee0fa;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.weather-card img {
+  margin: 10px 0;
+  width: 100px;
+  height: 100px;
+}
+
+.weather-card h2 {
+  font-size: 2rem;
+  color: #090000;
+}
+
+.weather-card p {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 90px;
+}
+
+footer p {
+  font-size: 1.2rem;
+}
+
+.author-photo {
+  margin-top: 10px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0057b7;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .app-container {
+    padding: 20px;
+  }
+
+  .input-section {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin-left: 0;
+  }
+}
