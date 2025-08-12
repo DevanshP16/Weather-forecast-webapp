@@ -1,4 +1,3 @@
 # Weather-forecast-webapp
-This is my first repository.
+This is a Weather Forecast webapp as my first webdevproject 
 <br>
-Author- Devansh Pandey
